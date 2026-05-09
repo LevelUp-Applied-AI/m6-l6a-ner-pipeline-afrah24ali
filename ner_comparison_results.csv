@@ -1,0 +1,5 @@
+Language,Model,total_entities,density,examples,no_entity_rate,ORG,LOC,OTHER,PERSON
+English,spaCy,93,7.62,"[{'text': 'IPCC', 'label': 'OTHER'}, {'text': 'Sixth Assessment Report', 'label': 'OTHER'}, {'text': 'Celsius', 'label': 'PERSON'}]",0.0,39,27,15.0,12
+English,XLM-R,93,7.62,"[{'text': 'Antonio Guterres', 'label': 'PERSON'}, {'text': 'COP', 'label': 'ORG'}, {'text': 'COP', 'label': 'ORG'}]",0.0,55,28,0.0,10
+Arabic,spaCy,20,2.15,"[{'text': 'وأكد التقرير', 'label': 'PERSON'}, {'text': 'وقّع الأردن', 'label': 'OTHER'}, {'text': 'وأكد وزير', 'label': 'PERSON'}]",0.25,2,2,7.0,9
+Arabic,XLM-R,64,6.88,"[{'text': 'الهيئة الحكومية الدولية المعنية بتغير المناخ', 'label': 'ORG'}, {'text': 'الأردن', 'label': 'LOC'}, {'text': 'البنك الدولي', 'label': 'ORG'}]",0.0,33,29,0.0,2
